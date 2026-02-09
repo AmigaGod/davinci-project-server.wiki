@@ -1,0 +1,6 @@
+DaVinci Project Server GUI
+Documentation maintained by the project contributors
+For issues or feature requests, visit the repository’s Issues page
+For installation and update instructions, see the Installation page
+For development details, see the Developer Guide
+Project licensed under the repository’s stated license
