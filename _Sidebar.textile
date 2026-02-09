@@ -1,22 +1,22 @@
 Home
-Getting Started
-Installation
-install.sh
-update.sh
-uninstall.sh
-Developer Guide
-Project Structure
-Backend
-Frontend
-Running Without Docker
-Roadmap
-Database Schema
-Resolve Tables
-Custom Tables
-Relationships
-REST API Documentation
-Project Endpoints
-Locking Endpoints
-Metadata Endpoints
-Troubleshooting
-FAQ
+  Getting Started
+  Installation
+    install.sh
+    update.sh
+    uninstall.sh
+  Developer Guide
+    Project Structure
+    Backend
+    Frontend
+    Running Without Docker
+  Roadmap
+  Database Schema
+    Resolve Tables
+    Custom Tables
+    Relationships
+  REST API Documentation
+    Project Endpoints
+    Locking Endpoints
+    Metadata Endpoints
+  Troubleshooting
+  FAQ
