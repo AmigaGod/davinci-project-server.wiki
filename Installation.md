@@ -1,27 +1,63 @@
-This page describes how to install and deploy the DaVinci Project Server GUI.
+This page describes how to install, update, and remove the DaVinci Project Server GUI. The project includes helper scripts to simplify deployment and maintenance.
 
 Clone the Repository
 git clone <your repo URL>
+cd <your repo folder>
 
-Start the Server
+Installation Using install.sh (Recommended)
+The project includes an install.sh script that automatically sets up and starts the entire stack.
+Run:
+./install.sh
+The script performs the following:
+• 	Builds or pulls required Docker images
+• 	Creates necessary Docker volumes
+• 	Starts the PostgreSQL and GUI containers
+• 	Ensures correct port mappings
+• 	Verifies that the stack is running
+After installation, the GUI will be available in your browser.
+
+Manual Installation (Alternative)
+If you prefer not to use install.sh, you can start the stack manually:
 docker compose up -d
 This launches:
-- PostgreSQL 15
-- The GUI application
+• 	PostgreSQL 15
+• 	The GUI application
+
+Updating the Application Using update.sh
+To update the application to the latest version, use:
+./update.sh
+This script performs:
+• 	Pulling the latest changes from the repository
+• 	Rebuilding the GUI container
+• 	Restarting the Docker stack
+• 	Applying any required migrations or cleanup steps
+This is the recommended way to keep your installation up to date.
+
+Uninstalling Using uninstall.sh
+To completely remove the application, run:
+./uninstall.sh
+This script:
+• 	Stops all running containers
+• 	Removes the containers
+• 	Removes associated Docker volumes
+• 	Cleans up leftover files or temporary data
+Warning: Running uninstall.sh will delete all stored projects unless you have backups.
 
 Accessing the GUI
-Open your browser and go to:
+After installation, open your browser and go to:
 http://localhost:8090
+If running on a server, replace localhost with the server’s IP address.
 
 Data Persistence
-The PostgreSQL container uses a Docker volume to store data.
-Stopping or restarting the container does not delete projects.
+Project data is stored inside a Docker volume.
+This ensures that:
+• 	Restarting containers does not delete data
+• 	Updates do not overwrite existing projects
+Only uninstall.sh removes the data volume.
 
-Updating the Application
-- Pull the latest changes
-- Rebuild the GUI container
-- Restart the stack
-
-Uninstalling
-docker compose down
-docker volume rm <volume name>
+Troubleshooting
+If the GUI does not start:
+• 	Ensure Docker is running
+• 	Run docker compose logs
+• 	Verify that port 8090 is not in use
+• 	Re-run install.sh
