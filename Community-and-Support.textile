@@ -1,0 +1,32 @@
+Slack Workspace
+The project has an active Slack workspace where contributors, testers, and users can discuss development, ask questions, report issues, and collaborate on new features.
+Join the Slack workspace using the invite link below:
+https://join.slack.com/t/amigagod/shared_invite/zt-3pjl2uccm-Tv_VJQNr3mVBFM~Fq1n5_g
+
+What You Can Use Slack For
+• 	Asking questions about installation or configuration
+• 	Discussing bugs or unexpected behavior
+• 	Suggesting new features
+• 	Coordinating development tasks
+• 	Sharing ideas for improvements
+• 	Getting help from other contributors
+
+When to Use GitHub Instead
+Use GitHub Issues for:
+• 	Bug reports
+• 	Feature requests
+• 	Technical problems that require tracking
+• 	Tasks that need to be documented and assigned
+Use GitHub Discussions for:
+• 	Broader conversations
+• 	Design ideas
+• 	Feedback on milestones
+• 	Planning future features
+Slack is for fast communication.
+GitHub is for permanent documentation and tracking.
+
+Community Guidelines
+• 	Be respectful and constructive
+• 	Keep discussions focused on the project
+• 	Avoid sharing sensitive or private data
+• 	Use GitHub Issues for anything that needs long-term tracking
