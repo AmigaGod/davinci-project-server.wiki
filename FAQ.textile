@@ -1,0 +1,57 @@
+This page answers common questions about the DaVinci Project Server GUI, its features, and how to use it.
+
+What is the DaVinci Project Server GUI?
+It is a custom management interface for DaVinci Resolve PostgreSQL project libraries.
+It provides a clearer, safer, and more modern alternative to the official Blackmagic Project Server tool.
+
+Does this replace the official DaVinci Resolve Project Server?
+No.
+It works alongside the official Project Server and uses the same PostgreSQL database format.
+You can use both tools at the same time.
+
+Does this modify my Resolve projects?
+No.
+The GUI only reads project metadata and performs safe operations such as delete, lock, and unlock.
+It does not modify project content or timelines.
+
+What versions of PostgreSQL are supported?
+The project is built and tested with PostgreSQL 15, which is the version used by recent DaVinci Resolve installations.
+
+Do I need Docker?
+Yes, the recommended setup uses Docker Compose to run:
+• 	The PostgreSQL server
+• 	The GUI application
+This ensures consistent behavior across systems.
+
+Where is my project data stored?
+Inside a Docker volume created by the PostgreSQL container.
+This allows data to persist across restarts and updates.
+
+How do I update the application?
+Use the update.sh script included in the repository.
+It pulls the latest changes, rebuilds the GUI container, and restarts the stack.
+
+How do I uninstall the application?
+Use the uninstall.sh script.
+It stops and removes containers and volumes.
+Warning: This will delete all stored projects unless you have backups.
+
+What is the purpose of the locking system?
+The locking system prevents unsafe actions such as deleting or renaming a project while someone is using it.
+It also shows who last opened a project and who is currently inside it.
+
+Can multiple users access the GUI?
+Yes.
+The GUI is web-based and can be accessed from any device on the network.
+
+Does the GUI support user accounts or permissions?
+Not yet.
+Role-based access control (RBAC) is planned for a future milestone.
+
+Can I run this without Docker?
+Yes, but it is not recommended.
+You would need to run the Flask backend manually and connect it to a PostgreSQL server.
+
+Is there a backup or versioning system?
+Not yet.
+Backup and versioning features are planned for a later milestone.
