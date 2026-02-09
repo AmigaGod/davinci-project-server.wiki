@@ -1,15 +1,22 @@
 Home
-  Getting Started
-  Installation
-    install.sh
-    update.sh
-    uninstall.sh
+
+Getting Started
+
+Installation
+  install.sh
+  update.sh
+  uninstall.sh
+
+User Documentation
+  Troubleshooting
+  Community and Support
+
+Developer Documentation
   Developer Guide
     Project Structure
     Backend
     Frontend
     Running Without Docker
-  Roadmap
   Database Schema
     Resolve Tables
     Custom Tables
@@ -18,5 +25,6 @@ Home
     Project Endpoints
     Locking Endpoints
     Metadata Endpoints
-  Troubleshooting
-  Community and Support
+
+Project Planning
+  Roadmap
