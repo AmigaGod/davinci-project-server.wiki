@@ -19,4 +19,4 @@ Home
     Locking Endpoints
     Metadata Endpoints
   Troubleshooting
-  FAQ
+  Community and Support
